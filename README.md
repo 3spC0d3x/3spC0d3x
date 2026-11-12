@@ -1,92 +1,36 @@
 <p align="center">
-  <img src="https://media.tenor.com/JZFx5PtapzcAAAAC/pepe-hacker-pog.gif" alt="Pepe Hacker">
+  <img src="./assets/mercury-banner.svg" alt="3SP C0D3X · Mercury" width="100%">
 </p>
-
-<h1 align="center">🌅 About Me</h1>
-<p align="center">
-  Self-taught developer with beginner-level skills in Python. <br> 
-  Experienced in building web applications using HTML, CSS, JavaScript, and React. Currently expanding my knowledge in backend development with Node.js and Express.
-</p>
-
----
-
-<h2 align="center">💻 Tech Knowledge</h2>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++">
-  <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white" alt="Java">
-  <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python">
-  <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" alt="JavaScript">
-  <img src="https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/C%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#">
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
+  <a href="https://github.com/3spC0d3x?tab=repositories"><img src="https://img.shields.io/badge/Explorar-repositorios-A855F7?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios"></a>
+  <a href="https://github.com/3spC0d3x/mercury-discord-bot-base"><img src="https://img.shields.io/badge/Proyecto_destacado-Mercury-FFE600?style=for-the-badge&logo=discord&logoColor=17121D" alt="Mercury"></a>
 </p>
 
----
+## ⚡ Sobre mí
 
-<h2 align="center">📊 GitHub Stats</h2>
+Creo herramientas para comunidades, automatizaciones y proyectos con estética cyberpunk. Me centro en construir soluciones útiles, claras y fáciles de mantener con JavaScript, Node.js y la API de Discord.
 
-<div align="center">
-  <a href="https://github.com/3spC0d3x/">
-    <img src="https://github-readme-stats.vercel.app/api?username=3spC0d3x&include_all_commits=true&count_private=true&show_icons=true&line_height=20&title_color=7A7ADB&icon_color=2234AE&text_color=D3D3D3&bg_color=0,000000,130F40" width="450" alt="3spC0d3x's GitHub Stats"/>
-    <img src="https://github-readme-stats.vercel.app/api/top-langs?username=3spC0d3x&show_icons=true&locale=en&layout=compact&line_height=20&title_color=7A7ADB&icon_color=2234AE&text_color=D3D3D3&bg_color=0,000000,130F40" width="375" alt="3spC0d3x's Top Languages"/>
-  </a>
-</div>
+## ☿ Proyecto destacado
 
----
+### [Mercury — Discord Bot Base](https://github.com/3spC0d3x/mercury-discord-bot-base)
 
-<h2 align="center">📫 Connect with me</h2>
-<p align="center">
-  <a href="https://www.linkedin.com/in/3spC0d3x/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="https://twitter.com/3spC0d3x" target="_blank">
-    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter">
-  </a>
-  <a href="mailto:3spC0d3x@example.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-  </a>
+Una base pública de bot para Discord con bienvenida personalizada, panel de estado verde/rojo, pulso automático y configuración segura sin tokens en el repositorio.
+
+## 🧰 Tecnologías
+
+<p>
+  <img src="https://img.shields.io/badge/JavaScript-17121D?style=for-the-badge&logo=javascript&logoColor=FFE600" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Node.js-17121D?style=for-the-badge&logo=nodedotjs&logoColor=57F287" alt="Node.js">
+  <img src="https://img.shields.io/badge/Discord_API-17121D?style=for-the-badge&logo=discord&logoColor=A855F7" alt="Discord API">
+  <img src="https://img.shields.io/badge/Git-17121D?style=for-the-badge&logo=git&logoColor=FF6B6B" alt="Git">
 </p>
 
----
-
-<h2 align="center">🔧 Projects & Highlights</h2>
-
-### [Discord_Cloner](https://github.com/3spC0d3x/Discord_Cloner)
-Clone all Discord servers to your main Discord with server ID.
+## 📊 Actividad
 
 <p align="center">
-  <img src="https://media.giphy.com/media/lP8xu5t2DLGG045H8F/giphy.gif" width="200" alt="Project Image">
+  <img src="https://github-readme-stats.vercel.app/api?username=3spC0d3x&show_icons=true&hide_border=true&title_color=FFE600&icon_color=A855F7&text_color=EDE9FE&bg_color=0D0614" alt="Estadísticas de 3spC0d3x" height="165">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=3spC0d3x&layout=compact&hide_border=true&title_color=FFE600&text_color=EDE9FE&bg_color=0D0614" alt="Lenguajes principales" height="165">
 </p>
 
----
-
-<h2 align="center">📜 License</h2>
-<p align="center">
-  <a href="https://github.com/3spC0d3x/3spC0d3x/blob/main/LICENSE.txt">
-    <img src="https://img.shields.io/badge/License-MIT-important" alt="License">
-  </a>
-</p>
-
----
-
-<h2 align="center">📌 Other Information</h2>
-
-- **Python Versions**: 
-  - ![Python 3.9](https://img.shields.io/badge/Python-3.9-informational.svg)
-  - ![Python 3.10](https://img.shields.io/badge/Python-3.10-informational.svg)
-
-- **Test Coverage**:
-  ![Coverage](https://img.shields.io/badge/coverage-95%25-green)
-
-- **Disclaimer**:
-  | All programs were made for educational purposes. |
-  |-------------------------------------------------|
-  All projects were created only for good purposes and personal use. By using these programs, you agree that you hold responsibility and accountability for any consequences caused by your actions.
-
----
-
-<p align="center">
-  <img src="https://media.tenor.com/GfSX-u7VGM4AAAAC/coding.gif" alt="Coding">
-</p>
-
+<p align="center"><sub>☿ 3SP C0D3X · Mercurio online</sub></p>
