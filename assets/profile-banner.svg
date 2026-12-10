@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="3spC0d3x - GHOST//IDE">
+  <!-- (c) 2026 3spC0d3x - GHOST//IDE - original artwork - https://github.com/3spC0d3x -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4b0e1c"/>
+      <stop offset="0.45" stop-color="#1b0910"/>
+      <stop offset="1" stop-color="#030509"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#ff405c" stroke-opacity=".07" stroke-width="1"/>
+    </pattern>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#ffffff" fill-opacity=".03"/>
+    </pattern>
+    <filter id="glow" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .disp{font-family:'Bahnschrift SemiCondensed','Bahnschrift','Roboto Condensed','Arial Narrow',sans-serif;font-weight:700}
+      .mono{font-family:Consolas,'Cascadia Mono','JetBrains Mono','DejaVu Sans Mono',monospace}
+    </style>
+  </defs>
+
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <rect width="1200" height="320" fill="url(#grid)"/>
+  <rect width="1200" height="320" fill="url(#scan)"/>
+
+  <!-- angular panel -->
+  <path d="M40 40H1132L1160 68V280H68L40 252Z" fill="#0a0c12" fill-opacity=".86" stroke="#3a1420" stroke-width="2"/>
+  <path d="M40 40H120" stroke="#ff405c" stroke-width="3"/>
+  <path d="M1080 280H1160" stroke="#55f6ff" stroke-width="3"/>
+
+  <text x="76" y="84" class="mono" font-size="15" letter-spacing="4" fill="#ff405c">PERFIL // 3spC0d3x</text>
+  <text x="1124" y="84" class="mono" font-size="15" letter-spacing="3" fill="#7d8294" text-anchor="end">STATUS: ONLINE</text>
+
+  <!-- title with glitch RGB split -->
+  <g opacity=".55"><text x="68" y="176" class="disp" font-size="92" letter-spacing="4" fill="#ff405c">GHOST//IDE</text></g>
+  <g opacity=".55"><text x="80" y="174" class="disp" font-size="92" letter-spacing="4" fill="#55f6ff">GHOST//IDE</text></g>
+  <text x="74" y="175" class="disp" font-size="92" letter-spacing="4" fill="#e6e8ee">GHOST<tspan fill="#ff405c" filter="url(#glow)">//</tspan>IDE</text>
+
+  <text x="80" y="220" class="mono" font-size="22" letter-spacing="6" fill="#55f6ff">JUNIOR DEV · PYTHON // HTML // C</text>
+
+  <rect x="80" y="242" width="300" height="6" fill="#f5e642" filter="url(#glow)"/>
+
+  <text x="1124" y="262" class="mono" font-size="16" letter-spacing="3" fill="#7d8294" text-anchor="end">0x<tspan fill="#f5e642" font-weight="700">3SP</tspan> · BUILD · BREAK · REBUILD</text>
+</svg>
