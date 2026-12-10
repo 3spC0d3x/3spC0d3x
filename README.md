@@ -56,7 +56,7 @@ público (verde/rojo), pulso automático y configuración segura sin tokens en e
 </p>
 
 <p align="center">
-  <a href="https://3spc0d3.me"><img alt="web" src="https://img.shields.io/badge/WEB-3spc0d3.me-f5e642?style=for-the-badge&labelColor=0a0c12"></a>
+  <a href="https://3spc0d3x.github.io"><img alt="portfolio" src="https://img.shields.io/badge/PORTFOLIO-3spc0d3x.github.io-f5e642?style=for-the-badge&labelColor=0a0c12"></a>
 </p>
 
 <p align="center"><sub><code>GHOST//IDE · 3spC0d3x · online</code></sub></p>
